@@ -1,1 +1,4 @@
-*Effect or Situation  Init bonus   Concealment   Detection   Recon   Engagement control   Maneuver   Attacker to Hit   Target   Damage mod   Morale   Combat drop
+Situation | Init bonus | Conceal | Detect | Recon | Engage control | Maneuver | Attacker to Hit | Target | Dmg mod | Morale | Combat drop
+--------- | ---------- | ------- | ------ | ----- | -------------- | -------- | --------------- | ------ | ------- | ------ | -----------
+Probes | | | +1 | +1 |
+
