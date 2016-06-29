@@ -16,4 +16,19 @@ Reliable Loyalty | | | | | 0 | | | | | -1 |
 Fanatical Loyalty | | | | |+2 | | -1 | -1 | | -4 |
 Superior Combat Doctrine | +1 | | | | -1 | | -1 | | +.1 |
 Flawed Combat Doctrine | -1 | | | | +1 | +1 | | -.1 |
-
+**Formation Modifications** |
+Mercenary | | | | | -1 | |+1 |
+Infantry | | | | | +2 | | | +1 | | +2 | -2 |
+Vehicle Only | | | | | +1 | | | | | +1 | +1 |
+Engineers eng12+ | | | | | -1 | | -1 | +1 | +0/-.2 |
+Trenchworks trn12+ | | | | | -1 | | -1 | +1 | +0/-.2 |
+Hidden | | | +2
+Conducts Ambush | | | | | | | -1 |
+Arrived on Transport | | | | | | | | -2
+Fortify Orders | | | | | | | | | +0/-.1
+Defend Orders | | | | | | | | | +0/-.1
+Aerospace Formation | | -1 | +2 | | | +2 | | -2
+Recon Formation One Hex | | | +3 | | +2 | -2 | +1 | +1 | -.5/-.5
+Recon Formation Two Hexes | | | +2 | |+2 |-2 | +1 | +1 | -.5/-.5
+Recon Formation Three Hexes | | | +1 | +2 | -2 | +1 | +1 | -.5/-.5
+Recon Strike | | | | | | | | +2 | -.75M -.5L
