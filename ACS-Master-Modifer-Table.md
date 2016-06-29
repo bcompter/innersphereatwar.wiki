@@ -1,0 +1,1 @@
+*Effect or Situation  Init bonus   Concealment   Detection   Recon   Engagement control   Maneuver   Attacker to Hit   Target   Damage mod   Morale   Combat drop
