@@ -37,3 +37,8 @@ Forced Engagement | | | | | -3 | +1 | 0 | 0 | -.5/-.5
 Overrun | | | | | +/- size diff | | 0 | 0 | -.75S -.5 M
 Successful Evade | | | | | -3 | | +1 |
 Failed Evade | | | | | | | +1 | +2 | -.5/-.5
+Rear Guard Tactic Attacker entering from primary direction | | | | | -2 | -2 | | | +0 (-.5 against diff form)/ -.25 |
+Rear Guard attacker opposite dir | | | | | +2 | | | | +0 (-.5)/ -.25 |
+Rear Guard side dir | | | | | -1 | -1 | | | 0 (-.5)/ -.25 |
+**Combat Unit** |
+Wet Behind the Ears | | +3 | | -3 | +3 | +4 | +2 | +2 | -.2 | +2 | +4
