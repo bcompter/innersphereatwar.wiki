@@ -42,3 +42,18 @@ Rear Guard attacker opposite dir | | | | | +2 | | | | +0 (-.5)/ -.25 |
 Rear Guard side dir | | | | | -1 | -1 | | | 0 (-.5)/ -.25 |
 **Combat Unit** |
 Wet Behind the Ears | | +3 | | -3 | +3 | +4 | +2 | +2 | -.2 | +2 | +4
+Really Green | | +2 | | -2 | +2 | +3 | +1 | +1 | -.1 | +1 | +3
+Green | | +1 | | -1 | +1 | +2 | | | | | +2
+Regular | | | | | | +1 | -1 | | | -1 | +1
+Veteran | | -1 | | +1 | -1 | | -2 | | +.1 | -2 |
+Elite | | -2 | | +2 | -2 | -1 | -3 | | +.2 | -3 | -1
+Heroic | | -3 | | +3 | -3 | -2 | -4 | | +.3 | -4 | -2
+Legendary | | -3 | | +3 | -4 | -3 | -4 | | +.4 | -5 | -3
+Target Movement Modifer | | | | | | | +TMM
+Morale Shaken | | -1 | -1 | -1 | +1 | 0 | +1 | -1
+Morale Unsteady | | -2 | -2 | -2 | +2 | +1 | +2 | -2
+Morale Broken | | autofail | -3 | -3 | +3 | +2 | +3 | -3 | -.2
+Morale Routed | | autofail | -4 | -4 | autofail | +2 | +4 | -4 | -.4
+Fatigue | | -value | -value | -value | +value | +value | | -.0 to -.4 | +value | +value
+No Supply | | | | | +4 | | +3 | | -.1 cumulative | +4
+Conducting a Quick March | | autofail | -1 | -1 | | | +1 | -1
