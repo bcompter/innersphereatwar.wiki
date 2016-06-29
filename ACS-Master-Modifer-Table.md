@@ -32,3 +32,8 @@ Recon Formation One Hex | | | +3 | | +2 | -2 | +1 | +1 | -.5/-.5
 Recon Formation Two Hexes | | | +2 | |+2 |-2 | +1 | +1 | -.5/-.5
 Recon Formation Three Hexes | | | +1 | +2 | -2 | +1 | +1 | -.5/-.5
 Recon Strike | | | | | | | | +2 | -.75M -.5L
+Aerial Recon | | | +2 to +4 |
+Forced Engagement | | | | | -3 | +1 | 0 | 0 | -.5/-.5
+Overrun | | | | | +/- size diff | | 0 | 0 | -.75S -.5 M
+Successful Evade | | | | | -3 | | +1 |
+Failed Evade | | | | | | | +1 | +2 | -.5/-.5
