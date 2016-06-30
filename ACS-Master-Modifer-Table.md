@@ -70,3 +70,28 @@ Ambushed | | | | | | | | -6 | | +4/+3
 From Castle Brian | | | | | | -2 | -2 | -.2 
 Attached from Behind | | | | | | | -1 | | +.2
 Infantry or Protomech in Urban Hex | | +2 | | | | | +1
+**Aerospace** |
+Capital or sub capital ship using non missile | | | | | | | +1
+Advanced Capital missile attack |
+Target in same sector |
+Target in Adjacent Sector | | | | | | | +2
+Orbital Artillery Attacks |
+Orbit to Surface Attack base modifier | | | | | | | +3
+Attack is from central zone | | | | | | | +1
+Attack is from inner zone | | | | | | | +4
+Target is painted by TAG | | | | | | | -1
+Attacker is robotic unit | | | | | | | +1
+Attacker is part of C3 naval network space only | | | | | | | -1
+Attacker has targeting damage per hit | | | | | | | +2
+High speed attack | | | | | | | +8
+Point defense vs capital missiles |
+Point defense damage one point | | | | | | | +1
+Point defense 2+ damage | | | | | | | autofail
+Screen lauchers | | | | | | | +value
+Target is crippled | | | | | | | -2
+Telroperated missiles | | | | | | | -1
+**Air to Ground** |
+Ground Strike | | | | | | | +2 to -3 | +2/+0 |
+Ground Bombing | | | | | | | +1 | | -.75
+Attacking formation is being attacked by another aerospace formation | | | | | | | +2
+Target is ground recon formation | | | | | | | +3
