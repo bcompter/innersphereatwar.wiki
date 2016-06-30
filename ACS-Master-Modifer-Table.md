@@ -57,3 +57,16 @@ Morale Routed | | autofail | -4 | -4 | autofail | +2 | +4 | -4 | -.4
 Fatigue | | -value | -value | -value | +value | +value | | -.0 to -.4 | +value | +value
 No Supply | | | | | +4 | | +3 | | -.1 cumulative | +4
 Conducting a Quick March | | autofail | -1 | -1 | | | +1 | -1
+**Combat Modifer** |
+Short Range | | | | | | | -1
+Medium Range | | | | | | | +2
+Long Range | | | | | | | +4
+Standard Tactics |
+Aggressive Tactics | | | | | | | +1 to +5 | | +.1 to + .5 
+Defensive Tactics | | | | | | | +1 to +5 | | +0/-.1 to -.5
+Target is Secondary | | | | | | | +2 | | -.25
+Formation is in Fortification | | | | | +value | | | +value
+Ambushed | | | | | | | | -6 | | +4/+3
+From Castle Brian | | | | | | -2 | -2 | -.2 
+Attached from Behind | | | | | | | -1 | | +.2
+Infantry or Protomech in Urban Hex | | +2 | | | | | +1
