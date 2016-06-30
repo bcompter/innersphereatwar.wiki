@@ -7,3 +7,5 @@ RP Supply costs are given per Regiment.  However, Combat Commands are organized 
 What makes a Combat Command In-Combat?  Is it the presence of enemy forces in system?  Would a dropship full of infantry located at P1 of the SSRM trigger all planet side defenders to consume Supply RP at the Combat rate?  What if attacking forces only enter the system on the last Order Point of the ISW turn?  Would defenders consume at the Combat rate as if they had been in combat the entire turn?
 
 Also, damaged units can quickly generate holes in their TO&E.  Will a force pay full price to supply badly damaged hole ridden formations?
+
+I think, from my reading, that CCs consume the combat rp if they were in combat the previous turn. Also I think the CC regiments are made of three acs combat unit which is usually made of three combat teams.  That is from the estimate that each acs combat unit is a battalion as shown in the acs combat unit examples. 
