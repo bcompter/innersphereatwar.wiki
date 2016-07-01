@@ -8,4 +8,4 @@ To keep things orderly and organized the code will have to intelligently execute
 
 Each ISW turn will thus be resolved in four sub-phases.  For each Order Point resolved, players will be required to resolve two ACS combat turns per conflict.
 
-Military Orders may be written conditionally but it seems like the gm will need to make some calls. 
+_Military Orders may be written conditionally but it seems like the gm will need to make some calls._
