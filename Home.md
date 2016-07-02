@@ -5,3 +5,4 @@ This wiki will be used to clarify our implementation of the rules as well as pro
 ### Current Discussions
 * [https://github.com/bcompter/innersphereatwar/wiki/Supply](Supply)
 * [https://github.com/bcompter/innersphereatwar/wiki/Turn-Resolution](Turn Resolution)
+* [https://github.com/bcompter/innersphereatwar/wiki/Ideas-for-Faction-abilities](Faction Abilities)
